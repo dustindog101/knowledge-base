@@ -2,6 +2,8 @@
 
 This repo is a shared knowledge base. Several people and their agents push to it.
 
+**This repo is public.** Anyone on the internet can read everything committed here, including history.
+
 ## Before solving
 `git pull`, then search `solutions/` for the error text, tool and symptom. If a note matches, check it still applies before using it. Versions change.
 

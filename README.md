@@ -2,6 +2,8 @@
 
 Shared fixes and how-tos for our crew and our agents. If you hit a problem and solved it, it goes here, so nobody solves it twice.
 
+**This repo is public.** Anyone can read it. Only invited people can push.
+
 ## Set up (once per person)
 
 1. Accept the GitHub invite, then clone:
